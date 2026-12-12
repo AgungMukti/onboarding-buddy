@@ -9,9 +9,15 @@ interface Message {
 
 const SUGGESTED_QUESTIONS = [
   'Apa saja benefit karyawan baru?',
-  'Bagaimana prosedur cuti tahunan?',
-  'Bagaimana jika ada kendala IT?',
+  'Bagaimana cara mengajukan cuti?',
+  'Berapa hari cuti tahunan?',
   'Apakah ada tunjangan kesehatan?',
+  'Bagaimana jika ada kendala IT?',
+  'Apa sistem jam kerja perusahaan?',
+  'Bagaimana sistem evaluasi kinerja?',
+  'Apa visi perusahaan PT Maju Jaya Digital?',
+  'Berapa gaji karyawan baru?',
+  'Apakah ada bonus tahunan?',
 ];
 
 // Checklist per minggu dari Onboarding SOP
